@@ -1,0 +1,63 @@
+{
+  "_placeholder": true,
+  "_note": "SAMPLE DATA ONLY - not Jaani Street Food's real menu or prices. Replace by running sync_square.py to produce menu.json.",
+  "restaurant": {
+    "name": "Jaani Street Food",
+    "timezone": "Australia/Sydney",
+    "hours": "Please confirm opening hours",
+    "pickup_minutes": 20,
+    "delivery": false,
+    "human_phone": ""
+  },
+  "categories": [
+    {"id": "rolls", "name": "Rolls"},
+    {"id": "sides", "name": "Sides"},
+    {"id": "drinks", "name": "Drinks"}
+  ],
+  "items": [
+    {
+      "id": "roll_chicken", "category": "rolls", "name": "Sample Chicken Roll", "price": 1200,
+      "description": "Sample item", "synonyms": ["chicken wrap", "paratha roll"],
+      "allergens": ["gluten", "dairy"],
+      "modifier_groups": [
+        {"id": "spice", "name": "Spice level", "min": 1, "max": 1, "options": [
+          {"id": "mild", "name": "Mild", "price_delta": 0},
+          {"id": "medium", "name": "Medium", "price_delta": 0},
+          {"id": "hot", "name": "Hot", "price_delta": 0}]},
+        {"id": "extras", "name": "Extras", "min": 0, "max": 3, "options": [
+          {"id": "cheese", "name": "Extra cheese", "price_delta": 150},
+          {"id": "egg", "name": "Egg", "price_delta": 200},
+          {"id": "jalapeno", "name": "Jalapenos", "price_delta": 100}]}
+      ]
+    },
+    {
+      "id": "samosa", "category": "sides", "name": "Sample Veg Samosa", "price": 400,
+      "description": "Sample item", "dietary": ["vegetarian"], "allergens": ["gluten"],
+      "modifier_groups": []
+    },
+    {
+      "id": "fries", "category": "sides", "name": "Sample Masala Fries", "price": 800,
+      "description": "Sample item", "dietary": ["vegetarian"], "synonyms": ["chips"],
+      "modifier_groups": [
+        {"id": "size", "name": "Size", "min": 1, "max": 1, "options": [
+          {"id": "small", "name": "Small", "price_delta": 0},
+          {"id": "large", "name": "Large", "price_delta": 300}]}
+      ]
+    },
+    {
+      "id": "lassi", "category": "drinks", "name": "Sample Mango Lassi", "price": 700,
+      "description": "Sample item", "dietary": ["vegetarian"], "allergens": ["dairy"],
+      "modifier_groups": []
+    },
+    {
+      "id": "soda", "category": "drinks", "name": "Sample Soft Drink", "price": 400,
+      "description": "Sample item", "synonyms": ["coke", "soda", "pop"],
+      "modifier_groups": [
+        {"id": "flavour", "name": "Flavour", "min": 1, "max": 1, "options": [
+          {"id": "cola", "name": "Cola", "price_delta": 0},
+          {"id": "lemonade", "name": "Lemonade", "price_delta": 0},
+          {"id": "zero", "name": "Cola Zero", "price_delta": 0, "available": false}]}
+      ]
+    }
+  ]
+}
